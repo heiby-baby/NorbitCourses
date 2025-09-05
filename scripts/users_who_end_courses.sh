@@ -1,0 +1,1 @@
+sudo -u postgres psql -f sql/users_who_end_courses.sql

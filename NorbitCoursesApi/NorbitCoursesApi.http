@@ -1,0 +1,6 @@
+@NorbitCoursesApi_HostAddress = http://localhost:5137
+
+GET {{NorbitCoursesApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

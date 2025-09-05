@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "b0qUmAiyEN0pym0AIuS7NQa52KByKP2N/kTTq5zPoXw=",
+  "Source": "NorbitCoursesApi",
+  "BasePath": "_content/NorbitCoursesApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

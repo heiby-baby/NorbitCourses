@@ -1,0 +1,24 @@
+#!/bin/bash
+
+#sudo pacman -S postgresql
+# Скачание .net
+#sudo pacman -S dotnet-sdk # V 9.0.X
+
+# Создаём веб-апи
+#dotnet new webapi -n NorbitCourses
+
+# Добавляем нужные пакеиы 
+
+dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
+dotnet add package Microsoft.EntityFrameworkCore.Design
+
+
+export PATH="$PATH:~/.dotnet/tools"
+ dotnet ef migrations add InitialLowerCase --project NorbitCoursesApi/NorbitCoursesApi.csproj
+dotnet ef database update --project NorbitCoursesApi/NorbitCoursesApi.csproj
+
+
+dotnet run --project .NorbitCoursesApi/
+
+
+# Реализовать прогресс курса
